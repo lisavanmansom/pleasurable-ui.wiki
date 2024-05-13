@@ -4,7 +4,7 @@
 
 Op maandag zijn we begonnen met het analyseren van de leertaak en een planning te maken, ook hebben we een projectboard gemaakt. Verder hebben we ook afspraken gemaakt hoe we te werk gaan.
 
-**Taken week 1**
+**Taken week 1:**
 Responsive design + fetch
 Playlist toevoegen + redesign
 Homepage redesign

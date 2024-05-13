@@ -4,10 +4,10 @@
 
 Op maandag zijn we begonnen met het analyseren van de leertaak en een planning te maken, ook hebben we een projectboard gemaakt. Verder hebben we ook afspraken gemaakt hoe we te werk gaan.
 
-**Taken week 1 per persoon:**
-Responsive design + fetch - Lisa 
-Playlist toevoegen + redesign - Misah
-Homepage redesign - Hadil
+**Taken week 1 **
+Responsive design + fetch
+Playlist toevoegen + redesign
+Homepage redesign
 
 **Maandag 13.05**
 planning + taakvaerdeling

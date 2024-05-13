@@ -23,3 +23,42 @@ Verder aan persoonlijke taken
 
 **Vrijdag 17.05**
 Pull request  + branches - homepage af
+
+### Code afspraken
+
+#### Inpringen
+Bij het inspringen hebben we afgesproken dat we het laten inspringen per element.
+
+```
+        <div class="header-allstories">
+            <div class="header-title"><h3>All stories</h3>
+            <a href="/allstories"><p>Show all stories</p></a></div>
+
+            <form action="/" method="get">
+
+                <% language.forEach(language => { %>
+                <button title="language" type="button">
+                  <img src="https://fdnd-agency.directus.app/assets/<%= language.flag %>" width="25" height="10"
+                  onerror="this.onerror=null;this.src='Placeholder-2.png';" alt="language flag">
+                  <%- language.language %>
+                </button>
+                <% }) %>
+
+            </form>
+        </div>
+```
+#### Comments
+
+#### Annotatie css
+##### generieke css
+##### nesting css
+
+Naamgeving
+Classnames
+
+```
+    <section class="sug-playlist">
+```
+
+Javascript annotatie
+Server annotatie

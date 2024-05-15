@@ -144,4 +144,9 @@ Als laatste had ik een breakdown schets gemaakt van all-playlist pagina gemaakt,
 <img width="750" alt="Scherm­afbeelding 2024-05-13 om 12 56 08" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/c42d1f46-8114-4619-9fc5-012621a9b2ea">
 
 # Dinsdag 14 mei
+## Bouwen
 
+# Woensdag 15 mei
+## Analyseren
+
+We hebben afspraken gemaakt over pull-request, ik assign mijn pull-request naar Patrick en Misah.

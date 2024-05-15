@@ -146,7 +146,41 @@ Als laatste had ik een breakdown schets gemaakt van all-playlist pagina gemaakt,
 # Dinsdag 14 mei
 ## Bouwen
 
-# Woensdag 15 mei
-## Analyseren
+Op dinsdag ben ik begonnen met het verder gaan bouwen van de clientside fetch. 
 
-We hebben afspraken gemaakt over pull-request, ik assign mijn pull-request naar Patrick en Misah.
+```
+if (request.body.actie === 'like') {
+    // posten naar directus..
+    fetch(`${apiUrl}/tm_likes/`, {
+      method: 'POST',
+      body: JSON.stringify({
+        user: 5,
+        playlist: request.body.id,
+      }),
+      headers: {
+        'Content-Type': 'application/json; charset=UTF-8',
+      },
+    }).then((postResponse) => {
+      console.log(postResponse)
+      response.redirect(303, '/lessons')
+    })
+  } else if (request.body.actie === 'unlike') {
+    // deleten naar directus..
+    fetch(`${apiUrl}/tm_likes/${request.body.likeId}`, {
+      method: 'DELETE',
+      headers: {
+        'Content-Type': 'application/json; charset=UTF-8',
+      },
+```
+
+# Woensdag 15 mei
+
+We begonnen de dag met afspraken maken over pull-request en branches. Ik assign mijn pull-request naar Patrick en Misah.
+
+## Ontwerp
+## Figma schets home-page
+
+Ik heb een nette schets gemaakt in Figma van de home-page zodat ik duidelijk mijn visie kan overbrengen aan mijn teamgenoten. Als achtergrond wil ik een dynamische achtergrond toevoegen en de circle laten roteren zodat het interactief en dynamisch is voor de eindgebruiker.
+
+<img height="400" alt="Scherm­afbeelding 2024-05-15 om 13 12 25" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/29c5ad3a-96de-4b5d-8555-cd6f337784db">
+<img height="400" alt="Scherm­afbeelding 2024-05-15 om 13 12 39" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/6039e8bb-929f-448f-99ce-a432fa9f3560">

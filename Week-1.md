@@ -184,3 +184,28 @@ Ik heb een nette schets gemaakt in Figma van de home-page zodat ik duidelijk mij
 
 <img height="400" alt="Scherm­afbeelding 2024-05-15 om 13 12 25" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/29c5ad3a-96de-4b5d-8555-cd6f337784db">
 <img height="400" alt="Scherm­afbeelding 2024-05-15 om 13 12 39" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/6039e8bb-929f-448f-99ce-a432fa9f3560">
+
+# Donderdag 16 mei
+## Bouwen
+
+Op donderdag begon ik met het maken van het redesign van de home-page
+
+# Vrijdag 16 mei
+## Analyseren
+### Kampvuursessie 1
+
+**Wat willen jullie opleveren?**
+
+Een goede werkende responsive website met een homepage en een lessons-page met een clientside fetch. Onze focus ligt op enhancen, we willen PE als default zodat de website voor iedereen toegankelijk is.
+
+Hoe ver zijn jullie?
+
+Op dit moment hebben we een homepage redesign gemaakt, de lessons-page is grotendeels PE gemaakt, er moeten nog een aantal kleine aanpassingen zodat het PE de default is.
+
+Wat moet er nog worden gedaan?
+
+De lessons-page moet nog responsive worden gemaakt en een aantal aanpassingen om het helemaal PE te maken.
+
+Hoe gaat de samenwerking? Wat gaat goed? Wat kan beter?
+
+De samenwerking gaat tot nu toe goed. We hebben op maandag duidelijk afspraken en code conventies gemaakt waardoor het voor iedereen duidelijk is. Misschien kan de communicatie not wat beter en kunnen we misschien vaker standups doen zodat het duidelijk is waar iedereen mee bezig is.

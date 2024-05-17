@@ -188,7 +188,11 @@ Ik heb een nette schets gemaakt in Figma van de home-page zodat ik duidelijk mij
 # Donderdag 16 mei
 ## Bouwen
 
-Op donderdag begon ik met het maken van het redesign van de home-page
+Op donderdag begon ik met het maken van het redesign van de home-page. Dit is het eindresultaat.
+
+<img height="300" alt="Scherm­afbeelding 2024-05-16 om 14 56 55" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/8d08e8a1-46ac-492a-9e65-5181816423ab">
+<img height="300" alt="Scherm­afbeelding 2024-05-16 om 14 57 22" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/d875b5bc-4abf-4d85-96e5-1ffb855ac651">
+
 
 # Vrijdag 16 mei
 ## Analyseren

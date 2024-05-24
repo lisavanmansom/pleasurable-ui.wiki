@@ -40,6 +40,8 @@ Als de JS uitstaat dan zijn de buttons weg. Omdat het zonder JS niet heel duidel
 
 #### Javascript
 
+Om de buttons werkend te maken en het een pleasurable te maken heb ik client-side JS toegevoegd, door dit toe te voegen heb kan je het carousel bedienen met de buttons.
+
 ```
 // Carousel own playlist
 // Buttons click scrollevent in carousel

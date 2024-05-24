@@ -59,3 +59,10 @@ nextBTN.addEventListener('click', function () {
   })
 });
 ```
+# Vrijdag
+## Integreren
+### Pull request + mergen
+
+Op vrijdag hebben we een pull request gemerged, we hebben de ['own-playlist section'](https://github.com/lisavanmansom/pleasurable-ui/pull/10) gemerged.
+
+<img width="750" alt="Scherm­afbeelding 2024-05-24 om 11 05 08" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/a1779952-1e85-4889-ad9e-f15f64783a45">

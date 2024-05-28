@@ -62,6 +62,8 @@ Op woensdag heb ik een aantal kleine aanpassingen gemaakt aan het carousel en he
 ## Analyseren
 ### Readme
 
+https://github.com/lisavanmansom/pleasurable-ui/blob/main/README.md
+
 # Woensdag 30 mei
 ## Integreren
 ### Mergen

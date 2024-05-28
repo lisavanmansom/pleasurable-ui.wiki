@@ -9,6 +9,8 @@ We zijn vandaag begonnen met een standup. Daarin hebben we ons werk laten zien e
 
 De 'own-playlist' header had ik de styling veranderd naar neon-styling ook heb ik om het meer pleasurable te maken bij de bedienknoppen een hover/click interactie toegevoegd. De achtergrond wordt donkerder als je clickt/hovered, hierdoor is het voor de gebruiker duidelijk dat ze gebruik maken van de hover.
 
+Ik heb het carousel gebouwd via de principes van [hierachy of users delight](https://www.nngroup.com/articles/theory-user-delight/#toc-hierarchy-of-user-needs-1), ik ben begonnen door het eerst functioneel te maken, dit heb ik gedaan door in de eerste laag en 2e laag (html) de buttons op hidden te zetten in html en het reliable te maken. Ik heb het usable gemaakt door de buttons, hierdoor kan je het bedienen door op de buttons te klikken. Om het pleasurable te maken heb ik scrollbehavior op smooth gezet en heb ik de buttons een hover gegeven zodat het duidelijk is voor de gebruiker dat ze de buttons gebruiken.
+
 <img height="300" alt="Scherm­afbeelding 2024-05-28 om 13 17 57" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/77e0a0c2-9bc0-4753-afc8-d1a736de9be1">
 <img height="300" alt="Scherm­afbeelding 2024-05-28 om 13 18 22" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/cc9ae47b-258b-4a72-bb05-8dce25844fdf">
 

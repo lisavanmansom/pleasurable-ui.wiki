@@ -55,6 +55,13 @@ nextBTN.addEventListener('mouseleave', () => {
 ## Integreren
 ### live-link
 
+Op woensdag heb ik een aantal kleine aanpassingen gemaakt aan het carousel en heb ik de main-branch live-gezet.
+
+[Live-link](https://pleasurable-ui-1.onrender.com/)
+
+## Analyseren
+### Readme
+
 # Woensdag 30 mei
 ## Integreren
 ### Mergen

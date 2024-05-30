@@ -16,6 +16,9 @@ Ik heb het carousel gebouwd via de principes van [hierachy of users delight](htt
 
 
 #### Javascript
+
+In de JS heb ik gezorgd dat buttons bedienbaar zijn, ook heb ik een click interactie (achtergrond kleur veranderd) op de buttons toegevoegd zodat het duidelijk voor de gebruiker is dat ze de button gebruiken.
+
 ```
 prevBTN.addEventListener('mousedown', () => {
   prevBTN.classList.add('button-background');

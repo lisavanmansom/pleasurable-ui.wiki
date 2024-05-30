@@ -73,10 +73,22 @@ https://github.com/lisavanmansom/pleasurable-ui/blob/main/README.md
 ## Integreren
 ### Mergen
 
-Op woensdag hebben we al ons werk [gemerged.](https://github.com/lisavanmansom/pleasurable-ui/pulls?q=is%3Apr+is%3Aclosed) We hebben uiteindelijk gekozen voor de homepage van mij met daarin de muis die Hadil heeft geanimeerd, ook heeft Hadil een pleasurable achtergrond (kleur veranderd per 12uur) in de homepage gemerged. Verder heb ik de 'own playlist' section geredesign en gemerged.
+Omdat we via [branches](https://github.com/lisavanmansom/pleasurable-ui/branches) werken hebben we op woensdag al ons werk [gemerged.](https://github.com/lisavanmansom/pleasurable-ui/pulls?q=is%3Apr+is%3Aclosed) We hebben uiteindelijk gekozen voor de homepage van mij met daarin de muis die Hadil heeft geanimeerd, ook heeft Hadil een pleasurable achtergrond (kleur veranderd per 12uur) in de homepage gemerged. Verder heb ik de 'own playlist' section geredesign en gemerged.
+
+#### Pull request
+
+https://github.com/lisavanmansom/pleasurable-ui/pulls?q=is%3Apr+is%3Aclosed
 
 <img height="400" alt="Scherm­afbeelding 2024-05-30 om 22 25 24" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/bea14247-677c-4dfa-80f7-b7fc1d601b42">
 <img height="400" alt="Scherm­afbeelding 2024-05-30 om 22 25 39" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/5de79103-b664-447f-9393-195d0bcea4af">
+
+***
+
+#### Branches
+
+https://github.com/lisavanmansom/pleasurable-ui/branches
+
+<img height="400" alt="Scherm­afbeelding 2024-05-30 om 23 12 33" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/aae52941-f329-42bf-967a-8248b70dfd36">
 
 # Donderdag 30 mei
 ## Testen

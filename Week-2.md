@@ -19,7 +19,7 @@ Voor de progressive enhancement-taak had ik besloten om een carousel in de site 
 ## Ontwerpen
 ### Pleasurable UI
 
-Vanuit de inspiratie had ik een breakdownschets gemaakt van het design wat ik in mijn site wilden
+Vanuit de inspiratie die ik had opgedaan heb ik dat toegepast in mijn ontwerp. Vanuit daar heb ik een breakdownschets gemaakt.
 
 <img width="427" alt="Scherm­afbeelding 2024-05-23 om 16 48 00" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/aada4d9f-8896-4f88-adbe-968f312fb2ae">
 

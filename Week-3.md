@@ -1,5 +1,5 @@
 # Maandag 28 mei
-## 
+## Analyseren
 ### Standup
 
 We zijn vandaag begonnen met een standup. Daarin hebben we ons werk laten zien en besproken wat we gaan doen deze komende dagen. Bij de 'own-playlist' section hadden we besproken dat de header-styling aangepast moet worden om het meer pleasurable te maken.
@@ -69,4 +69,19 @@ https://github.com/lisavanmansom/pleasurable-ui/blob/main/README.md
 # Woensdag 30 mei
 ## Integreren
 ### Mergen
+
+Op woensdag hebben we al ons werk [gemerged.](https://github.com/lisavanmansom/pleasurable-ui/pulls?q=is%3Apr+is%3Aclosed) We hebben uiteindelijk gekozen voor de homepage van mij met daarin de muis die Hadil heeft geanimeerd, ook heeft Hadil een pleasurable achtergrond (kleur veranderd per 12uur) in de homepage gemerged. Verder heb ik de 'own playlist' section geredesign en gemerged.
+
+<img height="400" alt="Scherm­afbeelding 2024-05-30 om 22 25 24" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/bea14247-677c-4dfa-80f7-b7fc1d601b42">
+<img height="400" alt="Scherm­afbeelding 2024-05-30 om 22 25 39" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/5de79103-b664-447f-9393-195d0bcea4af">
+
+# Donderdag 30 mei
+## Testen
+### Lighthouse
+
+Op donderdag heb ik de site getest op toegankelijkheid en performance. De score van de performance test is 37, we hebben deze sprint geen rekening gehouden met de performance en verschillende interacties toegevoegd, dit is te zien in de score van de site. Door een aantal aanpassingen is de toegankelijkheid ook daarbeneden gegaan sinds de laatste test, op dit moment is de score 84.
+
+<img height="400" alt="Scherm­afbeelding 2024-05-30 om 22 33 32" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/1f8cf0fe-59c2-4265-b1cb-d9fc4b784029">
+<img height="400" alt="Scherm­afbeelding 2024-05-30 om 22 31 15" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/d21fb09e-75d3-473b-8303-ec854c4de8c9">
+
 

@@ -19,7 +19,7 @@ Voor de progressive enhancement-taak had ik besloten om een carousel in de site 
 ## Ontwerpen
 ### Pleasurable UI
 
-Vanuit de inspiratie die ik had opgedaan heb ik dat toegepast in mijn ontwerp. Vanuit daar heb ik een breakdownschets gemaakt.
+Vanuit de inspiratie die ik had opgedaan heb ik dat toegepast in mijn ontwerp. Vanuit daar heb ik een breakdownschets gemaakt. In mijn ontwerp heb ik rekening gehouden met de [hierachy of user delight](https://www.nngroup.com/articles/theory-user-delight/#toc-hierarchy-of-user-needs-1) door met de lagen van PE te werken en pleasurable interacties toe te voegen.
 
 <img width="427" alt="Scherm­afbeelding 2024-05-23 om 16 48 00" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/aada4d9f-8896-4f88-adbe-968f312fb2ae">
 

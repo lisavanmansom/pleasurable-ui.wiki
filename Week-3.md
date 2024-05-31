@@ -103,21 +103,21 @@ Op donderdag heb ik de site getest op toegankelijkheid en performance. De score 
 ## Analyseren
 ### Kampvuursessie 2
 
-Wat wilden jullie opleveren?
+#### Wat wilden jullie opleveren?
 
 We wilden een werkende responsive website met een pleasurable homepage en een pleasurable lessons-page met een clientside fetch. Verder wilden we ook PE als default zodat de website voor iedereen toegankelijk is. Daarnaast hadden we besproken in de laatste week dat we 'all-playlist'-page wilden opleveren.
 
-Hoe ver zijn jullie gekomen?
+#### Hoe ver zijn jullie gekomen?
 
 We hebben een pleasurable homepage met een animatie en een achtergrond die per 12 uur veranderd. Op de lessons-page hebben we een overzicht voor 'own playlist' waar je ook je eigen playlist kan toevoegen, verder is er ook overzicht voor de 'stories' en kan je suggested- & liked playlist. Als laatste hadden we 2 pagina's gemaakt 'all-stories' en 'all-playlist', op deze pagina's kan je een duidelijk overzicht zien van de playlist/stories
 
-Wat moet er nog worden gedaan?
+#### Wat moet er nog worden gedaan?
 
 In de site zijn verschillende stijlen waardoor het niet consistent is, hier moeten nog een aantal veranderingen in worden gemaakt zodat het 1 geheel is. Verder kan het meer pleasurable en gebruiksvriendelijk (performance) worden gemaakt.
 
-Hoe ging de samenwerking? Wat ging goed? Wat kon beter?
+#### Hoe ging de samenwerking? Wat ging goed? Wat kon beter?
 
-De samenwerking tussen mij en Hadil ging goed, we hadden duidelijke communicatie en we konden goed feedback aan elkaar geven. Met Misah en Patrick ging de samenwerking minder, dit kwam omdat de communicatie erg stroef ging. Omdat ze vaker afwezig waren was het lastig om samen te werken en te volgen waar ze mee bezig waren. Ik had bij hun het idee dat ze niet heel veel toevoeging aan het team gaven door de stroeve communicatie. Verder hebben we ook niet heel veel feedback aan elkaar kunnen geven.
+De samenwerking tussen mij en Hadil ging goed, we hadden duidelijke communicatie en we konden goed feedback aan elkaar geven. Met Misah en Patrick ging de samenwerking minder, dit kwam omdat de communicatie erg stroef ging. Omdat ze vaker afwezig waren was het lastig om samen te werken en te volgen waar ze mee bezig waren. Ik had bij hun het idee dat ze niet heel veel toevoeging aan het team gaven door de stroeve communicatie, wat misschien wel was maar zo kwam het niet over. Verder hebben we ook niet heel veel feedback aan elkaar kunnen geven.
 
-Naar mijn mening kon de communicatie veel beter, omdat het vaak erg onduidelijk ging. Ook hadden we afspraken gemaakt om een standup te doen op maandag, woensdag en vrijdag, maar door de afwezigheid had dat niet heel veel waarde.
+Naar mijn mening kon de communicatie veel beter, omdat het vaak erg onduidelijk ging. Ook hadden we afspraken gemaakt om een standup te doen op maandag, woensdag en vrijdag, maar door de afwezigheid had dat niet heel veel waarde. We hadden in het [teamcanvas](https://github.com/lisavanmansom/pleasurable-ui/wiki/Week-1#teamcanvas) ook afspraken vastgelegd bij values en roles + activities, als ik daarop op terugkijk zie ik dat we ons daar ook niet helemaal aangehouden hebben.
 

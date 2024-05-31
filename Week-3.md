@@ -99,4 +99,25 @@ Op donderdag heb ik de site getest op toegankelijkheid en performance. De score 
 <img height="400" alt="Scherm­afbeelding 2024-05-30 om 22 33 32" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/1f8cf0fe-59c2-4265-b1cb-d9fc4b784029">
 <img height="400" alt="Scherm­afbeelding 2024-05-30 om 22 31 15" src="https://github.com/lisavanmansom/pleasurable-ui/assets/144007419/d21fb09e-75d3-473b-8303-ec854c4de8c9">
 
+# Vrijdag 31 mei
+## Analyseren
+### Kampvuursessie 2
 
+Wat wilden jullie opleveren?
+
+We wilden een werkende responsive website met een pleasurable homepage en een pleasurable lessons-page met een clientside fetch. Verder wilden we ook PE als default zodat de website voor iedereen toegankelijk is. Daarnaast hadden we besproken in de laatste week dat we 'all-playlist'-page wilden opleveren.
+
+Hoe ver zijn jullie gekomen?
+
+We hebben een pleasurable homepage met een animatie en een achtergrond die per 12 uur veranderd. Op de lessons-page hebben we een overzicht voor 'own playlist' waar je ook je eigen playlist kan toevoegen, verder is er ook overzicht voor de 'stories' en kan je suggested- & liked playlist. Als laatste hadden we 2 pagina's gemaakt 'all-stories' en 'all-playlist', op deze pagina's kan je een duidelijk overzicht zien van de playlist/stories
+
+Wat moet er nog worden gedaan?
+
+-sessie1
+De lessons-page moet nog responsive worden gemaakt en een aantal aanpassingen om het helemaal PE te maken. Aan de homepage gaan we ook nog verder werken.
+-
+Hoe ging de samenwerking? Wat ging goed? Wat kon beter?
+
+-sessie1
+De samenwerking gaat tot nu toe goed. We hebben op maandag duidelijk afspraken en code conventies gemaakt waardoor het voor iedereen duidelijk is. Misschien kan de communicatie not wat beter en kunnen we misschien vaker standups doen zodat het duidelijk is waar iedereen mee bezig is.
+-

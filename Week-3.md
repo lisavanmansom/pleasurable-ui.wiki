@@ -117,7 +117,7 @@ In de site zijn verschillende stijlen waardoor het niet consistent is, hier moet
 
 #### Hoe ging de samenwerking? Wat ging goed? Wat kon beter?
 
-Af en toe ging de samenwerking minder, dit kwam omdat de communicatie erg stroef ging. Verder hebben we ook niet heel veel feedback aan elkaar kunnen geven.
+De samenwerking tussen mij en Hadil ging goed, we hadden duidelijke communicatie en we konden goed feedback aan elkaar geven. Met Misah en Patrick ging de samenwerking minder, dit kwam omdat de communicatie erg stroef ging. Omdat ze vaker afwezig waren was het lastig om samen te werken en te volgen waar ze mee bezig waren. Ik had bij hun het idee dat ze niet heel veel toevoeging aan het team gaven door de stroeve communicatie, wat misschien wel was maar zo kwam het niet over. Verder hebben we ook niet heel veel feedback aan elkaar kunnen geven.
 
 Naar mijn mening kon de communicatie veel beter, omdat het vaak erg onduidelijk ging. Ook hadden we afspraken gemaakt om een standup te doen op maandag, woensdag en vrijdag, maar door de afwezigheid had dat niet heel veel waarde. We hadden in het [teamcanvas](https://github.com/lisavanmansom/pleasurable-ui/wiki/Week-1#teamcanvas) ook afspraken vastgelegd bij values en roles + activities, als ik daarop op terugkijk zie ik dat we ons daar ook niet helemaal aangehouden hebben.
 

@@ -226,9 +226,17 @@ Responsive design, PE als default in de webpages.
 
 Eerlijk voorop!
 
-#### Roles & skills (Benoem de specifieke rollen en taken van elk teamlid)
+#### Roles & skills & weaknesses + strengths  (Benoem de specifieke rollen en taken van elk teamlid)
 
 We verdelen de taken aan de begin van de week, hierdoor veranderd de dynamiek in het team en kunnen we beter feedback op elkaar geven.
+
+Ook hebben we een persoonlijkheidstest gedaan om de strengths en weaknessen te identificeren.
+
+Strenghts:
+* Lisa -> Efficient, Energetic, Self-Confident, Strong-Willed, Strategic Thinkers & Charismatic and Inspiring;
+
+Weaknesses:
+* Lisa -> Stubborn and Dominant, Intolerant, Impatient, Arrogant, Poor Handling of Emotions & Cold and Ruthless;
 
 #### Rules & activities
 
